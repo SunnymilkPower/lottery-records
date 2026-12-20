@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "draw_id": "2026-12-20-xiaoheihe-001",
+  "activity_title": "小黑盒社区抽奖活动",
+  "drawn_at": "2026-12-20T15:26:17.323Z",
+  "algorithm": "xhh-sha256-fy-v1",
+  "tool_version": "1.1.0",
+  "participant_count": 31,
+  "winner_count": 1,
+  "files": {
+    "participants.json": {
+      "sha256": "ca79d829997d1db4b0c574a5a4d1b43e27af787728555f067d00403b458af13e",
+      "bytes": 3197
+    },
+    "result.json": {
+      "sha256": "64cf27dc94adf46228e69e324fac2a68789cf15a5eed20a7ecc351b9f8aaa92c",
+      "bytes": 1562
+    }
+  }
+}

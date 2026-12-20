@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "draw_id": "2026-12-20-xiaoheihe-001",
+  "activity_title": "小黑盒社区抽奖活动",
+  "drawn_at": "2026-12-20T15:26:17.323Z",
+  "algorithm": "xhh-sha256-fy-v1",
+  "tool_version": "1.1.0",
+  "participant_count": 31,
+  "winner_count": 1,
+  "allow_repeat_winners": false,
+  "dedupe_mode": "unique_per_user",
+  "seed_hex": "3a9c619ad1cf169fa5ddfc6c8a7041aef67bfb66ae20e8d257d233222f33579c",
+  "participants_sha256": "ca79d829997d1db4b0c574a5a4d1b43e27af787728555f067d00403b458af13e",
+  "rule_summary": {
+    "require_follower": true,
+    "min_comments": 1,
+    "require_like_list": true,
+    "like_verification_mode": "manual_nickname_list",
+    "like_list_count": 36,
+    "keyword_pattern": "",
+    "keyword_is_regex": false,
+    "start_time_iso": "",
+    "end_time_iso": "",
+    "exclude_author": true,
+    "dedupe_mode": "unique_per_user",
+    "allow_repeat_winners": false,
+    "notes": "",
+    "condition_logic": "AND",
+    "followed_before_iso": "2026-12-20T20:00"
+  },
+  "stats": {
+    "fan_num": 263,
+    "manual_like_count": 36,
+    "eligible_count": 31
+  },
+  "winners": [
+    {
+      "rank": 1,
+      "id": "76640565",
+      "name": "万人之上"
+    }
+  ],
+  "trust_boundary": "本核验可证明公布的开奖结果与公布的名单文件、随机种子及算法完全一致。使用 xhh-sha256-fy-v1 时无法单独证明开奖前未曾重抽种子；若同时附有开奖前 GitHub 名单承诺与 xhh-sha256-drand-v2 未来公共随机信标，则可验证随机源在承诺后产生且无法被人为挑选。"
+}

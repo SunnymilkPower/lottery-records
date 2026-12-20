@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "draw_id": "2026-12-20-xiaoheihe-001",
+  "activity_title": "小黑盒社区抽奖活动",
+  "source_platform": "小黑盒",
+  "locked_at": "2026-12-20T15:26:08.865Z",
+  "participant_count": 31,
+  "dedupe_mode": "unique_per_user",
+  "rule_summary": {
+    "require_follower": true,
+    "min_comments": 1,
+    "require_like_list": true,
+    "like_verification_mode": "manual_nickname_list",
+    "like_list_count": 36,
+    "keyword_pattern": "",
+    "keyword_is_regex": false,
+    "start_time_iso": "",
+    "end_time_iso": "",
+    "exclude_author": true,
+    "dedupe_mode": "unique_per_user",
+    "allow_repeat_winners": false,
+    "notes": "",
+    "condition_logic": "AND",
+    "followed_before_iso": "2026-12-20T20:00"
+  },
+  "stats": {
+    "fan_num": 263,
+    "manual_like_count": 36,
+    "eligible_count": 31
+  },
+  "privacy_notice": "公开记录已通过字段白名单脱敏：仅包含合格参与者 ID、昵称（及可选票数）、规则摘要与统计数字；不包含全量未参与粉丝列表、黑名单原文、IP 属地、第三方链接、抓包原文或任何账号凭据。",
+  "participants": [
+    {
+      "id": "82757776",
+      "name": "月下小竹"
+    },
+    {
+      "id": "102983332",
+      "name": "祥睦99"
+    },
+    {
+      "id": "76640565",
+      "name": "万人之上"
+    },
+    {
+      "id": "103593232",
+      "name": "奶蛙不削能玩吗"
+    },
+    {
+      "id": "90037062",
+      "name": "临陌_"
+    },
+    {
+      "id": "63169687",
+      "name": "李眠柯"
+    },
+    {
+      "id": "63068838",
+      "name": "真的受不了嘞"
+    },
+    {
+      "id": "74870941",
+      "name": "晚风不再11"
+    },
+    {
+      "id": "100704905",
+      "name": "曼波"
+    },
+    {
+      "id": "56444828",
+      "name": "叁拾13"
+    },
+    {
+      "id": "106504086",
+      "name": "睦祥99"
+    },
+    {
+      "id": "100780297",
+      "name": "QY1sd"
+    },
+    {
+      "id": "92211864",
+      "name": "玩家92211864"
+    },
+    {
+      "id": "91737804",
+      "name": "玩家91737804"
+    },
+    {
+      "id": "103282178",
+      "name": "episode89"
+    },
+    {
+      "id": "101969813",
+      "name": "哒哒哒呢"
+    },
+    {
+      "id": "25988929",
+      "name": "红发拉拉肥"
+    },
+    {
+      "id": "107252556",
+      "name": "短时间内"
+    },
+    {
+      "id": "83061181",
+      "name": "TRAVISlike"
+    },
+    {
+      "id": "34240789",
+      "name": "MuZiLi04"
+    },
+    {
+      "id": "73216672",
+      "name": "不锈钢盆"
+    },
+    {
+      "id": "83258681",
+      "name": "gho_0st_"
+    },
+    {
+      "id": "77461144",
+      "name": "寻梦不高兴"
+    },
+    {
+      "id": "44070661",
+      "name": "憨可达鸭"
+    },
+    {
+      "id": "102247756",
+      "name": "棋贰"
+    },
+    {
+      "id": "84085988",
+      "name": "赛博朋克边缘行者"
+    },
+    {
+      "id": "90740518",
+      "name": "火与酒之歌"
+    },
+    {
+      "id": "101173999",
+      "name": "树枭"
+    },
+    {
+      "id": "55375341",
+      "name": "奈白没了qaq"
+    },
+    {
+      "id": "105529849",
+      "name": "牧天九歌"
+    },
+    {
+      "id": "8960482",
+      "name": "窗棂上的夜莺"
+    }
+  ]
+}
